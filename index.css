@@ -1,0 +1,54 @@
+/* Write your code here. */
+
+.*{
+    box-sizing: border-box
+}
+
+body{
+    margin: 0px;
+}
+
+.boxed-app-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.heading{
+    color: #0f172a;
+    font-family: 'Roboto';
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.boxes-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.yellow {
+  background-color: #fbbf24;
+  height: 40px;
+  width: 40px;
+  text-align: center;
+  margin: 30px;
+}
+
+.blue {
+  background-color: #38bdf8;
+  height: 60px;
+  width: 60px;
+  text-align: center;
+  margin: 30px;
+}
+
+.pink {
+  background-color: #ec4899;
+  height: 80px;
+  width: 80px;
+  text-align: center;
+  margin: 30px;
+}
